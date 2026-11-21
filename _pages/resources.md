@@ -202,7 +202,7 @@ author_profile: true
       <span class="res-tag">CC BY-NC</span>
     </div>
     <div class="btn-row">
-      <a class="res-btn btn-primary" href="#">💻 GitHub</a>
+      <a class="res-btn btn-primary" href="https://github.com/funzi-son/NeuroSciDyn">💻 GitHub</a>
       <!-- <a class="res-btn btn-secondary" href="#">📄 Docs</a> -->
       <!-- <a class="res-btn btn-secondary" href="#">📝 Paper</a> -->
     </div>
