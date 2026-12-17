@@ -167,9 +167,36 @@ I am always interested in working with motivated students. If you are interested
 
 <div class="timeline" markdown="0">
 <div class="timeline-item">
+    <span class="date">Dec 2026</span>
+    <p> <i> When Representations Collapse in Logical Reasoning: Diagnosing and Mitigating Cascade Failures in LLM </i> accepted at <strong> ICLR 2027</strong>!</p>
+</div>
+
+<div class="timeline-item">
+    <span class="date">Dec 2026</span>
+    <p> <i> Aster: Learning Tensor-Network Structure for PDE Solving with a Differentiable Quantum--Classical Model</i> accepted at <strong> ICLR 2027</strong>!</p>
+</div>
+
+<div class="timeline-item">
+    <span class="date">Dec 2026</span>
+    <p> <i> FOCON: Formula-Conditioned Receiver-Aware Clause Communication Network for Parallel SAT Solving </i> accepted at <strong> ICLR 2027</strong>!</p>
+</div>
+
+
+<div class="timeline-item">
+    <span class="date">Dec 2026</span>
+    <p> <i> Faithful Rules Are Not Enough: Boolean Surrogates for Deep RL and an Audit of Their Concepts </i> accepted at <strong> ICLR 2027</strong>!</p>
+</div>
+
+<div class="timeline-item">
+    <span class="date">Dec 2026</span>
+    <p> <i> Joint Constraint and Threshold Recovery in Inverse Constrained Reinforcement Learning</i> accepted at <strong> AJCAI 2026</strong>!</p>
+</div>
+
+<div class="timeline-item">
     <span class="date">Oct 2026</span>
     <p> <i>Boundary-Focused Uncertainty for Annotation-Efficient Human-in-the-Loop Thyroid Cartilage Segmentation </i> accepted at <strong> WACV 2026</strong>!</p>
-  </div>
+</div>
+
 
 <div class="timeline-item">
     <span class="date">Sep 2026</span>
