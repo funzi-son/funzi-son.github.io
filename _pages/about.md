@@ -189,7 +189,7 @@ I am always interested in working with motivated students. If you are interested
 
 <div class="timeline-item">
     <span class="date">Dec 2026</span>
-    <p> <i> Joint Constraint and Threshold Recovery in Inverse Constrained Reinforcement Learning</i> accepted at <strong> AJCAI 2026</strong>!</p>
+    <p> <i> DualGate-Net: A Prior-Gated Dual-Encoder Framework for Histopathology Cell Detection</i> accepted at <strong> ICONIP 2026</strong>!</p>
 </div>
 
 <div class="timeline-item">
